@@ -1,0 +1,33 @@
+# Secrets
+.env
+
+# Data — never commit the raw dataset or generated monthly CSVs
+data/incoming/*.csv
+data/incoming/*.parquet
+data/raw/
+!data/incoming/.gitkeep
+
+# Airflow runtime
+airflow/logs/*
+!airflow/logs/.gitkeep
+airflow/plugins/*
+!airflow/plugins/.gitkeep
+standalone_admin_password.txt
+*.db
+
+# Spark
+spark/conf/*.jar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

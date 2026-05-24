@@ -1,0 +1,3 @@
+# Providers needed by the DAGs. Versions chosen for Airflow 2.9.0 compatibility.
+apache-airflow-providers-docker==3.10.0
+apache-airflow-providers-postgres==5.10.2
